@@ -1,0 +1,12 @@
+Task-1 focuses on building a strong foundation in core web development technologies and setting up a professional development environment. In this task, I developed a personal portfolio website using HTML, CSS, and JavaScript to showcase my skills, projects, and contact information.
+
+As part of the process, I set up the required tools including Git and GitHub for version control, and created a structured workflow to manage and track project progress through multiple commits.
+
+The portfolio website includes essential sections such as About Me, Projects, and Contact Form, along with responsive design techniques to ensure compatibility across different devices. Basic JavaScript functionalities like form handling and user interaction were also implemented.
+
+Additionally, I learned and applied:
+
+HTML5 structure and semantic elements
+CSS3 styling, layouts (Flexbox/Grid), and responsiveness
+JavaScript basics including DOM manipulation and event handling
+Git commands like init, add, commit, and push.
